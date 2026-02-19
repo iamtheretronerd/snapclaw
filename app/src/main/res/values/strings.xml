@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">SnapClaw</string>
+    <string name="live_stream">Live Stream</string>
+    <string name="stop_stream_button_title">Stop</string>
+</resources>
